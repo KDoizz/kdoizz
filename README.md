@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**KDoizz/kdoizz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Antonio "kdoizz" Victor, an infrastructure engineer based in Brazil.
 
-Here are some ideas to get you started:
+I am currently studying and transitioning into Offensive Security and SOC work at my job, in Curitiba, PR.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am also passionate about software engineering, and here I will be uploading some projects, experiments, and things I am currently working on. Everything here is built alone and from scratch, with no copy-paste templates.
+
+## Tools & Tec
+- Active Directory / Entra ID
+- Linux / Windows / Mac (including servers)
+- Networking / VPN / DNS
+- Cybersecurity / Offensive Security
+- Virtualization / VMs
+
+
+## A Bit About Me
+- My nickname, "kdoizz", comes from the fact that I’m also an alpinist!
+- I love Spider-Man!
+- I am a caffeine addict... for sure.
